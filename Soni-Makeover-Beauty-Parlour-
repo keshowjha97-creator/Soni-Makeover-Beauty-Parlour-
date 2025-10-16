@@ -1,0 +1,7 @@
+echo "# Soni-Makeover-Beauty-Parlour-" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/keshowjha97-creator/Soni-Makeover-Beauty-Parlour-.git
+git push -u origin main
